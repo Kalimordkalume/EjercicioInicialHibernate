@@ -2,9 +2,6 @@ package org.kalume.model;
 
 import jakarta.persistence.*;
 
-import java.util.ArrayList;
-import java.util.List;
-
 @Entity
 @Table(name = "anime_data")
 public class AnimeData extends Model {
